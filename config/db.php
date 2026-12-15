@@ -1,9 +1,9 @@
 <?php
 // Údaje k databázi – jsou JEN TADY, nikde jinde v projektu
-$host = "192.168.100.88";
-$dbname = "tester_blog1";
-$db_user = "tester";
-$db_password = "tester";
+$host = "89.168.43.83";
+$dbname = "s2025JanCernocky_blog1";
+$db_user = "s2025JanCernocky";
+$db_password = "Student123";
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $db_user, $db_password);
